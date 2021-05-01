@@ -4,3 +4,6 @@ This project is the source code for a submission to [Narrative Jam 3.](https://i
 
 ## Schedule
 The jam runs from April 30th to May 15th (16 days).
+
+## Technical Specs
+The build target is Windows 64 bit, at 16:9 aspect ratio.
